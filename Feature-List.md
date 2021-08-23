@@ -19,5 +19,7 @@
 ## Join Event
 - Logged in user can say if they are going to an event
 - Users can see a list of who is going to an event
+## Google Maps
+- Users can see the event location on Google Maps
 ## Messaging
 - Logged in users can message each other
