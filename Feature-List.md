@@ -1,4 +1,4 @@
-# MVP:
+# MVP
 ## User Auth
 - Users can sign up, log in, and log out.
 - Users can use a demo log in to try the site.
@@ -18,7 +18,7 @@
 - Logged in users can delete their comments on an event
 - Users can see comments on an event
 
-# Bonus MVP:
+# Bonus MVP
 ## Join Event
 - Logged in user can say if they are going to an event
 - Users can see a list of who is going to an event
