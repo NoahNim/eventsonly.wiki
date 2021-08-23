@@ -19,7 +19,7 @@
 | column name | data type | details |
 | ------------- | ------------- |------------- |
 | id         |     integer      |    not null, primary key    |
-| name  | string(50)    | not null    |
+| name  | string(255)    | not null    |
 | description | text | nullable
 | date | date | not null |
 | imgUrl   | string | not null  |
