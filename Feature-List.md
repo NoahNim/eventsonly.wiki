@@ -9,9 +9,10 @@
 - Logged in users will be able to create custom events with various fields/input types.
 - Logged in users can edit custom events that they have already created.
 - Logged in users can delete events that they have created.
-- Logged in users can view their events
+- Logged in users can view a list of events.
 ## Look At Events
 - Logged in and logged out users will be able to view a single event
+- Logged in and logged out users will be able to see that events details.
 ## Comment on event
 - Logged in users can comment on an event
 - Logged in users can edit their comments on an event
