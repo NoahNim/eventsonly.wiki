@@ -5,6 +5,9 @@
 - Users can't use certain features without logging in (like creating new forms and question types).
 - Logged in users are directed to a page which displays events
 - Logged out users are directed to a splash page
+
+## User Profile
+
 ## Create An Event
 - Logged in users will be able to create custom events with various fields/input types.
 - Logged in users can edit custom events that they have already created.
