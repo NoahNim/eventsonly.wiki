@@ -9,7 +9,7 @@
 | email    | string(250)     | not null, unique   |
 | biography | text(2000) | nullable |
 | profilePhoto | string(9999) | nullable |
-| eventPhoto | string(9999) | nullable |
+| photo | string(9999) | nullable |
 | hashedPassword | string.binary | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
@@ -22,7 +22,7 @@
 | name  | string(255)    | not null    |
 | description | text | nullable
 | date | date | not null |
-| imgUrl   | string | not null  |
+| eventPhoto  | string | not null  |
 | userId   | integer     | not null, foreignKey  |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
