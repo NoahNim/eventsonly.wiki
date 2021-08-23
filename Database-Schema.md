@@ -20,7 +20,7 @@
 | ------------- | ------------- |------------- |
 | id         |     integer      |    not null, primary key    |
 | name  | string(50)    | not null    |
-| details | string(9999) | nullable
+| details | text | nullable
 | date | date | not null |
 | imgUrl   | string | not null  |
 | userId   | integer     | not null, foreignKey  |
