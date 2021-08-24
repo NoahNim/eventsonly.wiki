@@ -9,7 +9,7 @@
 | email    | string(250)     | not null, unique   |
 | biography | text | nullable |
 | profilePhoto | string(7000) | nullable |
-| photo | string(9999) | nullable |
+| photo | string(7000) | nullable |
 | hashedPassword | string.binary | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
