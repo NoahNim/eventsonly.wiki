@@ -7,8 +7,8 @@
 | id         |     integer      |    not null, primary key    |
 | name  | string(30)    | not null    |
 | email    | string(250)     | not null, unique   |
-| biography | text(2000) | nullable |
-| profilePhoto | string(9999) | nullable |
+| biography | text | nullable |
+| profilePhoto | string(7000) | nullable |
 | photo | string(9999) | nullable |
 | hashedPassword | string.binary | not null |
 | created_at | datetime | not null |
@@ -22,7 +22,7 @@
 | name  | string(255)    | not null    |
 | description | text | nullable
 | date | date | not null |
-| eventPhoto  | string | not null  |
+| eventPhoto  | string(7000) | not null  |
 | userId   | integer     | not null, foreignKey  |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
