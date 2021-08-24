@@ -7,6 +7,8 @@
 | id         |     integer      |    not null, primary key    |
 | name  | string(30)    | not null    |
 | email    | string(250)     | not null, unique   |
+| firstName    | string(250)     | not null, unique   |
+| lastName    | string(250)     | not null, unique   |
 | biography | text | nullable |
 | profilePhoto | string(7000) | nullable |
 | photo | string(7000) | nullable |
