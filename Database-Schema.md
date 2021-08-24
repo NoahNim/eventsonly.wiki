@@ -37,3 +37,16 @@
 | eventId   | integer     | not null, foreignKey  |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+
+## rsvp
+
+| column name | data type | details |
+| ------------- | ------------- |------------- |
+| id         |     integer      |    not null, primary key    |
+| userId   | integer     | not null, foreignKey  |
+| eventId   | integer     | not null, foreignKey  |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+### Note To Future Self on RSVP Table
+RSVP Table has a Many to One relationship with events and users. RSVP belongs to Users, Users has many RSVP's. RSVP's belongs to events, Events has many RSVP's.
