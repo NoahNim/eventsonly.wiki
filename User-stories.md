@@ -24,3 +24,11 @@ As a PM when I click the edit event button on the page of an event I own, I am d
 As the PM when I am on the event page, if I click the delete event button then the event is deleted and I am redirected to the event listings page
 * There is a delete button on the event info page if that event belongs to the user
 * When the user clicks the delete button, the event is deleted
+# Comments
+## Create
+As the PM, when I click the Comment button I am given an input. I can type words into that input and when I click submit that comment appears on the page. If I do not fill out the comment input correctly I get a validation error.
+* There is a Comment button
+* When user clicks a comment an input is displayed
+* User can type into that input
+* If user tries to submit a comment that is empty or just 1 character they'll get a validation error
+* When user clicks the submit button their comment appears on the event page
