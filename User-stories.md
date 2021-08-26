@@ -21,3 +21,6 @@ As a PM when I click the edit event button on the page of an event I own, I am d
 * If the user gets validation errors those errors will be displayed at the top of the form as a list.
 * After filling out the form and clicking Edit (after confirming there are no validation errors), the user is redirected to the event page displaying their event
 ## Destroy
+As the PM when I am on the event page, if I click the delete event button then the event is deleted and I am redirected to the event listings page
+* There is a delete button on the event info page if that event belongs to the user
+* When the user clicks the delete button, the event is deleted
