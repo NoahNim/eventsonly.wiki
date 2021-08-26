@@ -32,3 +32,18 @@ As the PM, when I click the Comment button I am given an input. I can type words
 * User can type into that input
 * If user tries to submit a comment that is empty or just 1 character they'll get a validation error
 * When user clicks the submit button their comment appears on the event page
+## Read
+As a PM, I can view both my comments and the comments of other users.
+* Comments by the user are viewable on the page
+* Comments by other users are viewable on the page
+## Update
+As a PM, when I click the edit comment button on comments I have created an input appears letting me edit my comment. Then after hitting the submit button, my edited comment replaces the original. If I try to submit the edited comment without putting in anything I get validation errors
+* Users can see an edit comment button for comments they own
+* When users click the edit button they are given an input that has the current comment string in it, that string is now editable
+* If user tries to submit a comment that is empty or just 1 character they'll get a validation error
+* When user clicks the submit button their edited comment appears on the event page, their old comment is no longer there
+## Destroy
+As a PM, when I click the delete comment button of a comment I own that comment is deleted.
+* User can see a delete comment button for comments they  own
+* When the user clicks delete button they are asked to confirm
+* If they confirm they want to delete that comment, that comment no longer displays on the event page
